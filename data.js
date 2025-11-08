@@ -9,3 +9,7 @@ const products = [
     {id: 'p6', name: 'Grilled Chicken', price:'200.00'},
 ];
 
+let cart = [];
+
+module.exports ={products, cart};
+
